@@ -4,6 +4,8 @@ ESP32-based LoRa gateway responsible for receiving, validating, decoding and for
 
 > Part of the **[Smart Beehive Monitoring System](https://github.com/rusilveira/rusilveira#smart-beehive-monitoring-system)**: [sensor node](https://github.com/rusilveira/esp32-beehive-sensor-node-lora) · [LoRa link](https://github.com/rusilveira/esp32-lora-reliable-link) · **gateway** · [API](https://github.com/rusilveira/mms-backend) · [dashboard](https://github.com/rusilveira/mms-frontend)
 
+> **TCC field campaign:** the complete system that ran in the field campaign (30/05 to 06/06/2026) is consolidated in [stingless-bee-iot](https://github.com/rusilveira/stingless-bee-iot), tag `v1.0-campanha`. This repository is kept as a development record. Its radio settings and API failure handling differ from the campaign version (here SF7, 500 kHz and 2 dBm; in the field SF9, 250 kHz and 17 dBm).
+
 ---
 
 ## Problem
